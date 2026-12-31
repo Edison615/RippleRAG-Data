@@ -1,0 +1,251 @@
+question_id,source,category,depth,reference_hops,match_mode,slot_count,reference_edges,reference_paths,max_path_edges,sample_order
+QA_BATMAN_080,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,2
+QA_BATMAN_008,BATMAN-TCM 2.0,direct_relation,1,1,required_subset,1,1,1,1,3
+QA_BATMAN_001,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,2,2,1,4
+QA_BATMAN_115,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,5
+QA_BATMAN_075,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,6
+QA_BATMAN_043,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,7
+QA_BATMAN_034,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,8
+QA_TCM_086,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,9
+QA_TCM_105,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,10
+QA_TCM_013,TCM-SD,direct_relation,1,1,required_subset,1,1,1,1,11
+QA_TCM_003,TCM-SD,exact_set,1,1,exact_set,1,2,2,1,12
+QA_TCM_122,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,13
+QA_TCM_072,TCM-SD,multi_anchor_bridge,3,3,required_subset,2,3,3,1,14
+QA_TCM_047,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,15
+QA_TCM_018,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,16
+QA_BATMAN_078,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,17
+QA_BATMAN_093,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,18
+QA_BATMAN_012,BATMAN-TCM 2.0,direct_relation,1,1,required_subset,1,1,1,1,19
+QA_BATMAN_007,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,4,4,1,20
+QA_BATMAN_123,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,21
+QA_BATMAN_071,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,22
+QA_BATMAN_039,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,23
+QA_BATMAN_032,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,24
+QA_TCM_077,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,25
+QA_TCM_098,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,26
+QA_TCM_012,TCM-SD,direct_relation,1,1,required_subset,1,1,1,1,27
+QA_TCM_006,TCM-SD,exact_set,1,1,exact_set,1,2,2,1,28
+QA_TCM_119,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,29
+QA_TCM_075,TCM-SD,multi_anchor_bridge,3,3,required_subset,1,3,3,1,30
+QA_TCM_041,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,31
+QA_TCM_017,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,32
+QA_BATMAN_087,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,33
+QA_BATMAN_092,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,34
+QA_BATMAN_010,BATMAN-TCM 2.0,direct_relation,1,1,required_subset,1,1,1,1,35
+QA_BATMAN_003,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,3,3,1,36
+QA_BATMAN_122,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,37
+QA_BATMAN_062,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,38
+QA_BATMAN_046,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,39
+QA_BATMAN_016,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,40
+QA_TCM_082,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,41
+QA_TCM_099,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,42
+QA_TCM_011,TCM-SD,direct_relation,1,1,required_subset,1,1,1,1,43
+QA_TCM_002,TCM-SD,exact_set,1,1,exact_set,1,4,4,1,44
+QA_TCM_114,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,45
+QA_TCM_062,TCM-SD,multi_anchor_bridge,3,3,required_subset,2,3,3,1,46
+QA_TCM_043,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,47
+QA_TCM_016,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,48
+QA_BATMAN_077,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,49
+QA_BATMAN_103,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,50
+QA_BATMAN_011,BATMAN-TCM 2.0,direct_relation,1,1,required_subset,1,1,1,1,51
+QA_BATMAN_002,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,3,3,1,52
+QA_BATMAN_109,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,53
+QA_BATMAN_066,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,54
+QA_BATMAN_054,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,55
+QA_BATMAN_021,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,56
+QA_TCM_076,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,57
+QA_TCM_093,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,58
+QA_TCM_010,TCM-SD,direct_relation,1,1,required_subset,1,1,1,1,59
+QA_TCM_001,TCM-SD,exact_set,1,1,exact_set,1,5,5,1,60
+QA_TCM_118,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,61
+QA_TCM_063,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,62
+QA_TCM_052,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,63
+QA_TCM_034,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,64
+QA_BATMAN_083,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,65
+QA_BATMAN_104,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,66
+QA_BATMAN_009,BATMAN-TCM 2.0,direct_relation,1,1,required_subset,1,1,1,1,67
+QA_BATMAN_004,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,3,3,1,68
+QA_BATMAN_114,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,69
+QA_BATMAN_073,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,70
+QA_BATMAN_045,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,71
+QA_BATMAN_015,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,72
+QA_TCM_087,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,73
+QA_TCM_102,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,74
+QA_TCM_009,TCM-SD,direct_relation,1,1,required_subset,1,1,1,1,75
+QA_TCM_005,TCM-SD,exact_set,1,1,exact_set,1,2,2,1,76
+QA_TCM_113,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,77
+QA_TCM_073,TCM-SD,multi_anchor_bridge,3,3,required_subset,1,3,3,1,78
+QA_TCM_049,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,79
+QA_TCM_027,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,80
+QA_BATMAN_088,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,81
+QA_BATMAN_099,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,82
+QA_BATMAN_006,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,3,3,1,83
+QA_BATMAN_120,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,84
+QA_BATMAN_065,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,85
+QA_BATMAN_047,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,86
+QA_BATMAN_035,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,87
+QA_TCM_080,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,88
+QA_TCM_094,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,89
+QA_TCM_008,TCM-SD,exact_set,1,1,exact_set,1,3,3,1,90
+QA_TCM_116,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,91
+QA_TCM_065,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,92
+QA_TCM_051,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,93
+QA_TCM_031,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,94
+QA_BATMAN_081,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,95
+QA_BATMAN_105,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,96
+QA_BATMAN_005,BATMAN-TCM 2.0,exact_set,1,1,exact_set,1,2,2,1,97
+QA_BATMAN_117,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,98
+QA_BATMAN_061,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,99
+QA_BATMAN_053,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,100
+QA_BATMAN_013,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,101
+QA_TCM_084,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,102
+QA_TCM_091,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,103
+QA_TCM_007,TCM-SD,exact_set,1,1,exact_set,1,5,5,1,104
+QA_TCM_108,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,105
+QA_TCM_064,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,106
+QA_TCM_050,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,107
+QA_TCM_029,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,108
+QA_BATMAN_089,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,109
+QA_BATMAN_100,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,110
+QA_BATMAN_108,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,111
+QA_BATMAN_068,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,112
+QA_BATMAN_050,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,113
+QA_BATMAN_029,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,114
+QA_TCM_078,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,115
+QA_TCM_095,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,116
+QA_TCM_004,TCM-SD,exact_set,1,1,exact_set,1,5,5,1,117
+QA_TCM_111,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,118
+QA_TCM_067,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,119
+QA_TCM_058,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,120
+QA_TCM_020,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,121
+QA_BATMAN_076,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,122
+QA_BATMAN_097,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,123
+QA_BATMAN_119,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,124
+QA_BATMAN_064,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,125
+QA_BATMAN_042,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,126
+QA_BATMAN_036,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,127
+QA_TCM_081,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,128
+QA_TCM_103,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,129
+QA_TCM_117,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,130
+QA_TCM_074,TCM-SD,multi_anchor_bridge,3,3,required_subset,2,3,3,1,131
+QA_TCM_042,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,132
+QA_TCM_036,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,133
+QA_BATMAN_090,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,134
+QA_BATMAN_095,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,135
+QA_BATMAN_111,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,136
+QA_BATMAN_074,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,137
+QA_BATMAN_055,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,138
+QA_BATMAN_037,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,139
+QA_TCM_089,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,140
+QA_TCM_097,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,141
+QA_TCM_110,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,142
+QA_TCM_061,TCM-SD,multi_anchor_bridge,3,3,required_subset,1,3,3,1,143
+QA_TCM_059,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,144
+QA_TCM_014,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,145
+QA_BATMAN_082,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,146
+QA_BATMAN_096,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,147
+QA_BATMAN_125,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,148
+QA_BATMAN_067,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,149
+QA_BATMAN_040,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,150
+QA_BATMAN_024,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,151
+QA_TCM_083,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,152
+QA_TCM_100,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,153
+QA_TCM_109,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,154
+QA_TCM_071,TCM-SD,multi_anchor_bridge,3,3,required_subset,1,3,3,1,155
+QA_TCM_055,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,156
+QA_TCM_032,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,157
+QA_BATMAN_086,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,158
+QA_BATMAN_101,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,159
+QA_BATMAN_107,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,160
+QA_BATMAN_072,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,161
+QA_BATMAN_048,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,162
+QA_BATMAN_014,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,163
+QA_TCM_085,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,164
+QA_TCM_092,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,165
+QA_TCM_120,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,166
+QA_TCM_066,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,167
+QA_TCM_039,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,168
+QA_TCM_019,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,169
+QA_BATMAN_079,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,170
+QA_BATMAN_094,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,171
+QA_BATMAN_106,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,172
+QA_BATMAN_063,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,173
+QA_BATMAN_059,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,174
+QA_BATMAN_030,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,175
+QA_TCM_088,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,176
+QA_TCM_101,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,177
+QA_TCM_121,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,178
+QA_TCM_070,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,179
+QA_TCM_048,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,180
+QA_TCM_015,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,181
+QA_BATMAN_084,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,182
+QA_BATMAN_098,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,183
+QA_BATMAN_116,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,184
+QA_BATMAN_070,BATMAN-TCM 2.0,multi_anchor_bridge,3,2,required_subset,1,2,1,2,185
+QA_BATMAN_041,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,186
+QA_BATMAN_023,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,187
+QA_TCM_090,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,188
+QA_TCM_096,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,189
+QA_TCM_112,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,190
+QA_TCM_068,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,191
+QA_TCM_045,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,192
+QA_TCM_021,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,193
+QA_BATMAN_085,BATMAN-TCM 2.0,conjunctive_branch,3,3,required_subset,3,3,3,1,194
+QA_BATMAN_102,BATMAN-TCM 2.0,dependent_multi_slot,4,4,required_subset,4,4,4,1,195
+QA_BATMAN_110,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,196
+QA_BATMAN_069,BATMAN-TCM 2.0,multi_anchor_bridge,3,3,required_subset,2,3,3,1,197
+QA_BATMAN_044,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,198
+QA_BATMAN_026,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,199
+QA_TCM_079,TCM-SD,conjunctive_branch,3,3,required_subset,3,3,3,1,200
+QA_TCM_104,TCM-SD,dependent_multi_slot,4,4,required_subset,4,4,4,1,201
+QA_TCM_123,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,202
+QA_TCM_069,TCM-SD,multi_anchor_bridge,3,4,required_subset,2,4,4,1,203
+QA_TCM_053,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,204
+QA_TCM_025,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,205
+QA_BATMAN_118,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,206
+QA_BATMAN_038,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,207
+QA_BATMAN_028,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,208
+QA_TCM_107,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,209
+QA_TCM_056,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,210
+QA_TCM_022,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,211
+QA_BATMAN_112,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,212
+QA_BATMAN_051,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,213
+QA_BATMAN_031,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,214
+QA_TCM_115,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,215
+QA_TCM_057,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,216
+QA_TCM_030,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,217
+QA_BATMAN_121,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,218
+QA_BATMAN_058,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,219
+QA_BATMAN_033,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,220
+QA_TCM_124,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,221
+QA_TCM_046,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,222
+QA_TCM_033,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,223
+QA_BATMAN_113,BATMAN-TCM 2.0,long_chain,5,5,required_subset,5,5,5,1,224
+QA_BATMAN_049,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,225
+QA_BATMAN_017,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,226
+QA_TCM_106,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,227
+QA_TCM_060,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,228
+QA_TCM_026,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,229
+QA_BATMAN_124,BATMAN-TCM 2.0,long_chain,4,4,required_subset,4,4,4,1,230
+QA_BATMAN_056,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,231
+QA_BATMAN_025,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,232
+QA_TCM_125,TCM-SD,long_chain,5,5,required_subset,5,5,5,1,233
+QA_TCM_040,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,234
+QA_TCM_037,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,235
+QA_BATMAN_057,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,236
+QA_BATMAN_018,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,237
+QA_TCM_044,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,238
+QA_TCM_038,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,239
+QA_BATMAN_052,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,240
+QA_BATMAN_020,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,241
+QA_TCM_054,TCM-SD,three_hop_chain,3,3,required_subset,3,3,1,3,242
+QA_TCM_023,TCM-SD,two_hop,2,2,required_subset,2,2,1,2,243
+QA_BATMAN_060,BATMAN-TCM 2.0,three_hop_chain,3,3,required_subset,3,3,1,3,244
+QA_BATMAN_027,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,245
+QA_TCM_028,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,246
+QA_BATMAN_019,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,247
+QA_TCM_024,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,248
+QA_BATMAN_022,BATMAN-TCM 2.0,two_hop,2,2,required_subset,2,2,1,2,249
+QA_TCM_035,TCM-SD,two_hop,2,2,required_subset,2,2,2,1,250

@@ -1,0 +1,2001 @@
+question_id,source,comparator,dimension,full_available,other_available,decision,full_first,full_second,outcome,score,included
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_086,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_086,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_086,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_086,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_105,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_105,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_105,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_105,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_013,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_013,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_013,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_013,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_003,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_122,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_122,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_122,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_122,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_072,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_072,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_072,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_072,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_047,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_047,TCM-SD,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_047,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_047,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_018,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_018,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_018,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_018,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,B,A,L,0,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,B,A,L,0,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_077,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_077,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_077,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_077,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_098,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_098,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_098,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_098,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_012,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_119,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_119,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_119,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_119,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_075,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_041,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_041,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_041,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_041,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_017,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_017,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_017,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_017,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_082,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_082,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_082,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_082,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_011,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_011,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_011,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_011,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_002,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_002,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_002,TCM-SD,w/o EC,insightfulness,1,1,judge,B,A,L,0,1
+QA_TCM_002,TCM-SD,w/o EC,overall_quality,1,1,judge,B,Tie,C,0.5,1
+QA_TCM_114,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_114,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_114,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_114,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_062,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_062,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_062,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_062,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_043,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_043,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_043,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_043,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_016,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_016,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_016,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_016,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_010,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_010,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_010,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_010,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o EC,insightfulness,1,1,judge,B,A,L,0,1
+QA_TCM_001,TCM-SD,w/o EC,overall_quality,1,1,judge,B,Tie,C,0.5,1
+QA_TCM_118,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_118,TCM-SD,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_118,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_118,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_063,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_063,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_063,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_063,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_052,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_052,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_052,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_052,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_034,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_034,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_034,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_034,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_087,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_087,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_087,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_087,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_009,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_113,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_113,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_113,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_113,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_073,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_073,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_027,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_027,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_027,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_027,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_080,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_080,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_080,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_080,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_008,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_116,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_116,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_116,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_116,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_065,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_065,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_065,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_065,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_051,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_051,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_051,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_051,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_031,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_031,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_031,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_031,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,B,A,L,0,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,B,A,L,0,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_084,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_084,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_084,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_084,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_091,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_091,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_091,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_091,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_007,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o EC,insightfulness,1,1,judge,B,A,L,0,1
+QA_TCM_007,TCM-SD,w/o EC,overall_quality,1,1,judge,B,A,L,0,1
+QA_TCM_108,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_108,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_108,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_108,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_064,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_064,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_064,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_064,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_050,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_050,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_050,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_050,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_029,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_029,TCM-SD,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_029,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_029,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_078,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_078,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_078,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_078,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_095,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_095,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_095,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_095,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_004,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_004,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_004,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_004,TCM-SD,w/o EC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_111,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_111,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_111,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_111,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_067,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_067,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_067,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_067,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_058,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_058,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_058,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_058,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_020,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_020,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_020,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_020,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_081,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_081,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_081,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_081,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_117,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_117,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_117,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_117,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_074,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_074,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_074,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_074,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_042,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_042,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_042,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_042,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_036,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_036,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_036,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_036,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_089,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_089,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_089,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_089,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_097,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_097,TCM-SD,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_097,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_097,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_110,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_110,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_110,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_110,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_061,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_059,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_059,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_059,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_059,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_014,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_014,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_014,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_014,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_083,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_083,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_083,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_083,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_100,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_100,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_100,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_100,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_071,TCM-SD,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_071,TCM-SD,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_071,TCM-SD,w/o EC,insightfulness,1,1,judge,Tie,A,C,0.5,1
+QA_TCM_071,TCM-SD,w/o EC,overall_quality,1,1,judge,Tie,A,C,0.5,1
+QA_TCM_055,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_055,TCM-SD,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_055,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_055,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_032,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_032,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_032,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_032,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_085,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_085,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_085,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_085,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_092,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_092,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_092,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_092,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_066,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_066,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_066,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_066,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_039,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_039,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_039,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_039,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_019,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_019,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_019,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_019,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_121,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_121,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_121,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_121,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_070,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_070,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_070,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_070,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_048,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_048,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_048,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_048,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_015,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_015,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_015,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_015,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_090,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_090,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_090,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_090,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_096,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_096,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_096,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_096,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_112,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_112,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_112,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_112,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_068,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_068,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_068,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_068,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_079,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_079,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_079,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_079,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_104,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_104,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_104,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_104,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_123,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_123,TCM-SD,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_123,TCM-SD,w/o EC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_123,TCM-SD,w/o EC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_TCM_069,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_069,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_069,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_069,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_053,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_053,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_053,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_053,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_025,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_025,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_025,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_025,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_107,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_107,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_107,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_107,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_056,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_056,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_056,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_056,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_022,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_022,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_022,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_022,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_115,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_115,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_115,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_115,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_057,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_057,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_057,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_057,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_030,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_030,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_030,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_030,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_124,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_124,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_124,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_124,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_046,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_046,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_046,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_046,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_033,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_033,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_033,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_033,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_TCM_106,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_106,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_106,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_106,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_060,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_060,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_060,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_060,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_026,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_026,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_026,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_026,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_125,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_125,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_125,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_125,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_040,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_040,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_040,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_040,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_037,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_037,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_037,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_037,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_044,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_044,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_044,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_044,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_038,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_038,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_038,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_038,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_054,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_054,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_054,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_054,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_023,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_023,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_023,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_023,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_028,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_028,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_028,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_028,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_024,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_024,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_024,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_024,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_035,TCM-SD,w/o EC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_035,TCM-SD,w/o EC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_035,TCM-SD,w/o EC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_035,TCM-SD,w/o EC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_080,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_091,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_008,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_001,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_115,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_075,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_043,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_034,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_086,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_086,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_086,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_086,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_105,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_105,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_105,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_105,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_013,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_013,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_013,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_013,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_003,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_003,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_122,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_122,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_122,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_122,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_072,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_072,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_072,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_072,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_047,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_047,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_047,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_047,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_018,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_018,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_018,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_018,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_078,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_093,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_012,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_007,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_123,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_071,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_039,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_032,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_077,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_077,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_077,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_077,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_098,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_098,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_098,TCM-SD,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_098,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_012,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_006,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_119,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_119,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_119,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_119,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_075,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_041,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_041,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_041,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_041,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_017,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_017,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_017,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_017,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_087,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_092,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_010,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_003,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_122,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_062,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_046,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_016,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_082,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_082,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_082,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_082,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_099,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_099,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_011,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_011,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_011,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_011,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_002,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_002,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_002,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_002,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_114,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_114,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_114,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_114,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_062,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_062,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_062,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_062,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_043,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_043,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_043,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_043,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_016,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_016,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_016,TCM-SD,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_016,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_077,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_103,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_011,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_002,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_109,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_066,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_054,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_021,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_076,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_076,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_093,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_093,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_093,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_010,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_010,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_010,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_010,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_001,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_001,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_118,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_118,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_118,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_118,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_063,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_063,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_063,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_063,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_052,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_052,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_052,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_052,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_034,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_034,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_034,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_034,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_083,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_104,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_009,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_004,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_114,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_073,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_045,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_015,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_087,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_087,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_087,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_087,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_102,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_102,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_009,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_009,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_005,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_113,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_113,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_113,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_113,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_073,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_049,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_049,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_027,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_027,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_027,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_027,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_088,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_099,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_006,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_120,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_065,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_047,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_035,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_080,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_080,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_080,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_080,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_094,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_094,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_094,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_008,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_008,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_116,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_116,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_116,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_116,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_065,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_065,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_065,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_065,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_051,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_051,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_051,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_051,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_031,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_031,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_031,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_031,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,A,C,0.5,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_081,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_105,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_005,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_117,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_061,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_053,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_013,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_084,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_084,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_084,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_084,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_091,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_091,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_091,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_091,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_007,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_108,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_108,TCM-SD,w/o PC,faithfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_108,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_108,TCM-SD,w/o PC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_TCM_064,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_064,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_064,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_064,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_050,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_050,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_050,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_050,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_029,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_029,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_029,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_029,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_089,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_100,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_108,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_068,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_050,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_029,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_078,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_078,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_078,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_078,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_095,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_095,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_095,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_095,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_004,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_004,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_004,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_004,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_111,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_111,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_111,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_111,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_067,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_067,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_067,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_067,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_058,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_058,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_058,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_058,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_020,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_020,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_020,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_020,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_076,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_097,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_119,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_064,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_042,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_036,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_081,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_081,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_081,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_081,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_103,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_103,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_103,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_117,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_117,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_117,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_117,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_074,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_074,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_074,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_074,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_042,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_042,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_042,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_042,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_036,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_036,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_036,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_036,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_090,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_095,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_111,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_074,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_BATMAN_055,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_037,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_089,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_089,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_089,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_089,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_097,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_097,TCM-SD,w/o PC,faithfulness,1,1,judge,B,Tie,C,0.5,1
+QA_TCM_097,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_097,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_110,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_110,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_110,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_110,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_061,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_059,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_059,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_059,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_059,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_014,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_014,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_014,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_014,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_082,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_096,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_125,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_067,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_040,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_024,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_083,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_083,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_083,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_083,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_100,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_100,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_100,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_100,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_109,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_071,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_071,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_071,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_071,TCM-SD,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_055,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_055,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_055,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_055,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_032,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_032,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_032,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_032,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_086,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_101,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_107,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_072,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_048,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_014,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_085,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_085,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_085,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_085,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_092,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_092,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_092,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_092,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_120,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_120,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_066,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_066,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_066,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_066,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_039,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_039,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_039,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_039,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_019,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_019,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_019,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_019,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_079,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_094,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_106,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_063,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_059,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_030,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_088,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_101,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_101,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_101,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_121,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_121,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,A,C,0.5,1
+QA_TCM_121,TCM-SD,w/o PC,insightfulness,1,1,judge,A,A,C,0.5,1
+QA_TCM_121,TCM-SD,w/o PC,overall_quality,1,1,judge,A,A,C,0.5,1
+QA_TCM_070,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_070,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_070,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_070,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_048,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_048,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_048,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_048,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_015,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_015,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_015,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_015,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_084,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_098,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_116,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_070,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_041,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_023,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_090,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_090,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_090,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_090,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_096,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_096,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_096,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_096,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_112,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_112,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_112,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_112,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_068,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_068,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_068,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_068,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_045,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_045,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_045,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o PC,completeness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o PC,faithfulness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_021,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_085,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_102,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_110,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_069,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_044,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_026,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_079,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_079,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_079,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_079,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_104,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_104,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_104,TCM-SD,w/o PC,insightfulness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_104,TCM-SD,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_123,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_123,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_123,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_123,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_069,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_069,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_069,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_069,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_053,TCM-SD,w/o PC,completeness,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_053,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_053,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_053,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_025,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_025,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_025,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_025,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_118,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_038,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_028,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_107,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_107,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_107,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_107,TCM-SD,w/o PC,overall_quality,1,1,judge,A,Tie,C,0.5,1
+QA_TCM_056,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_056,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_056,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_056,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_022,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_022,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_022,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_022,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_112,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_051,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_031,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_115,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_115,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_115,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_115,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_057,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_057,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_057,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_057,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_030,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_030,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_030,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_030,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_121,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_058,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_033,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_124,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_124,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_124,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_124,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_046,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_046,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_046,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_046,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_033,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_033,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_033,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_033,TCM-SD,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_113,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_049,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_017,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_106,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_106,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_106,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_106,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_060,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_060,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_060,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_060,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_026,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_026,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_026,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_026,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_124,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_056,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_025,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_125,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_125,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_125,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_125,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_040,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_040,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_040,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_040,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_037,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_037,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_037,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_037,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_057,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_018,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_044,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_044,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_044,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_044,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_038,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_038,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_038,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_038,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_052,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_020,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_TCM_054,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_054,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_054,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_054,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_023,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_023,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_023,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_023,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_BATMAN_060,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,A,B,W,1,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_027,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_028,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_028,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_028,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_028,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_019,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_TCM_024,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_024,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_024,TCM-SD,w/o PC,insightfulness,1,1,judge,A,B,W,1,1
+QA_TCM_024,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,B,C,0.5,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_BATMAN_022,BATMAN-TCM 2.0,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_035,TCM-SD,w/o PC,completeness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_035,TCM-SD,w/o PC,faithfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_035,TCM-SD,w/o PC,insightfulness,1,1,judge,Tie,Tie,T,0.5,1
+QA_TCM_035,TCM-SD,w/o PC,overall_quality,1,1,judge,Tie,Tie,T,0.5,1
